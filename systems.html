@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dsync Automation | Systems</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Inter:wght@500;600&family=Source+Sans+3:wght@400;500&family=Work+Sans:wght@400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+  </head>
+  <body data-page="systems">
+    <a href="#main" class="skip-link">Skip to content</a>
+    <header class="site-header" data-site-header>
+      <div class="shell">
+        <a class="brand" href="index.html">Dsync Automation</a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="siteNav">
+          <span class="sr-only">Toggle navigation</span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+          <span class="nav-toggle__bar"></span>
+        </button>
+        <nav class="site-nav" id="siteNav">
+          <a href="index.html" data-nav="overview">Overview</a>
+          <a href="solutions.html" data-nav="solutions">Solutions</a>
+          <a href="systems.html" data-nav="systems">Systems</a>
+          <a href="contact.html" data-nav="contact">Contact</a>
+        </nav>
+        <div class="header-cta">
+          <a class="btn btn--ghost" href="contact.html">Talk to us</a>
+        </div>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero">
+        <div class="shell hero__grid">
+          <div class="hero__content">
+            <p class="eyebrow">Systems integration</p>
+            <h1>Deep sync across controls, MES, and enterprise clouds</h1>
+            <p class="lead">
+              Dsync brokers secure handshakes between OT and IT so data, commands, and approvals move in lockstep across every layer.
+            </p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="contact.html">Plan an integration sprint</a>
+              <a class="btn btn--secondary" href="#interfaces">Download the interface map</a>
+            </div>
+            <ul class="hero__stats">
+              <li>
+                <span class="hero__stat-value">90+</span>
+                <span class="hero__stat-label">Certified connectors</span>
+              </li>
+              <li>
+                <span class="hero__stat-value">120 ms</span>
+                <span class="hero__stat-label">Average round-trip</span>
+              </li>
+            </ul>
+          </div>
+          <div class="hero__media">
+            <figure class="reference-figure">
+              <img
+                src="https://images.unsplash.com/photo-1531972111231-7482a960e109?auto=format&fit=crop&w=900&q=80"
+                alt="Interface map across control rooms"
+                loading="lazy"
+              />
+              <figcaption>Live topology pulled from a remote architecture diagram.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="interfaces">
+        <div class="shell">
+          <div class="section__header">
+            <p class="eyebrow">Integration pillars</p>
+            <h2 class="section__title">One fabric, multiple protocol domains</h2>
+            <p class="section__description">
+              The systems layer keeps deterministic traffic safe on the plant floor while mirroring the same context to upstream analytics and business systems.
+            </p>
+          </div>
+          <div class="card-grid grid--3">
+            <article class="card">
+              <p class="card__eyebrow">Controls</p>
+              <h3>Deterministic handshake</h3>
+              <p>Bridge PLCs, DCS, and robot controllers through low-latency tunnels while preserving safety zoning.</p>
+              <div class="tag-pills">
+                <span>OPC UA</span>
+                <span>EtherNet/IP</span>
+              </div>
+            </article>
+            <article class="card">
+              <p class="card__eyebrow">Data fabric</p>
+              <h3>Normalized telemetry</h3>
+              <p>Stream events into a structured model that maps every signal to line, asset, and recipe metadata.</p>
+              <div class="tag-pills">
+                <span>Kafka</span>
+                <span>Schema</span>
+              </div>
+            </article>
+            <article class="card">
+              <p class="card__eyebrow">Governance</p>
+              <h3>Policy & compliance</h3>
+              <p>Apply identity, approvals, and audit trails to any command that leaves or enters the plant network.</p>
+              <div class="tag-pills">
+                <span>IAM</span>
+                <span>Audit</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--tight">
+        <div class="shell">
+          <div class="marquee" aria-label="Supported connectors">
+            <div class="marquee__row">
+              <span>OPC UA</span>
+              <span>MQTT</span>
+              <span>Modbus</span>
+              <span>Profinet</span>
+              <span>SQL</span>
+              <span>REST</span>
+            </div>
+            <div class="marquee__row" aria-hidden="true">
+              <span>OPC UA</span>
+              <span>MQTT</span>
+              <span>Modbus</span>
+              <span>Profinet</span>
+              <span>SQL</span>
+              <span>REST</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--media">
+        <div class="shell">
+          <div class="media-block">
+            <div class="media-block__media">
+              <img
+                src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=80"
+                alt="Operations center overseeing multiple facilities"
+                loading="lazy"
+              />
+            </div>
+            <div class="media-block__body">
+              <p class="eyebrow">Control tower</p>
+              <h2>One pane of glass for every connected plant</h2>
+              <p>
+                The Dsync control tower mirrors critical OT signals into a secure cloud workspace so leaders can supervise uptime, quality, and energy in real time.
+              </p>
+              <ul class="checklist">
+                <li>Policy-enforced command + control</li>
+                <li>Per-site digital twin overlays</li>
+                <li>Role-based work queues for engineering + ops</li>
+              </ul>
+              <div class="tag-pills">
+                <span>Command</span>
+                <span>Monitoring</span>
+                <span>Escalations</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell">
+        <p class="site-footer__brand">Dsync Automation</p>
+        <div class="site-footer__links">
+          <a href="index.html">Overview</a>
+          <a href="solutions.html">Solutions</a>
+          <a href="systems.html">Systems</a>
+          <a href="contact.html">Contact</a>
+        </div>
+        <p class="site-footer__note">© <span data-year></span> Dsync. Built for demonstration purposes.</p>
+      </div>
+    </footer>
+    <script src="assets/js/site.js" defer></script>
+  </body>
+</html>

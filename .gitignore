@@ -1,0 +1,60 @@
+# Dependency directories
+node_modules/
+bower_components/
+# Dependencies
+node_modules/
+
+# Build artifacts
+dist/
+build/
+.next/
+.out/
+
+# Environment files
+.env
+.env.*
+*.local
+
+# Logs and diagnostics
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+
+# Editor directories
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+# Node and build artifacts
+node_modules/
+.dist/
+yarn.lock
+package-lock.json
+
+# Logs
+npm-debug.log*
+yarn-error.log*
+*.log
+
+node_modules/
+dist/
+.env
+.DS_Store
+*.log
+# System files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local
+
+# Editors
+.vscode/
+.idea/
